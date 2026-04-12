@@ -9,7 +9,6 @@ A machine learning project that classifies Chronic Kidney Disease (CKD) from cli
 ```
 ├── knn1.ipynb                        # Main Jupyter Notebook
 ├── chronic_kidney_disease_full.arff  # Raw dataset (ARFF format)
-├── ckd_cleaned.csv                   # Cleaned/exported dataset
 └── README.md                         # Project documentation
 ```
 
